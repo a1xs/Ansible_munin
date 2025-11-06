@@ -1,0 +1,10 @@
+---
+# defaults
+
+domain_name: example.com
+munin_port: 8081
+munin_container_port: 80
+
+project_name: munin
+tz: Europe/Sofia
+nodes: node1:10.0.0.101 node2:10.0.0.102

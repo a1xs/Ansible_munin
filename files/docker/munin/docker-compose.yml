@@ -1,0 +1,18 @@
+---
+
+services:
+  munin:
+    image: dockurr/munin
+    container_name: ${PROJECT_NAME}
+    environment:
+      TZ: ${TZ}
+      NODES: ${NODES}
+    ports:
+      - ${LOCAL_PORT}:${CONTAINER_PORT}
+    volumes:
+      - ./lib:/var/lib/munin
+      - ./log:/var/log/munin
+      - ./conf:/etc/munin/munin-conf.d
+      - ./plugin:/etc/munin/plugin-conf.d
+    restart: always
+    stop_grace_period: 1m
