@@ -8,3 +8,7 @@ munin_container_port: 80
 project_name: munin
 tz: Europe/Sofia
 nodes: node1:10.0.0.101 node2:10.0.0.102
+
+nginx_log_dir: /var/log/nginx
+nginx_sites_available: /etc/nginx/sites-available
+nginx_sites_enabled: /etc/nginx/sites-enabled
